@@ -13,7 +13,7 @@ files = [
     "requirements.txt",
     "Dockerfile",
     "docker-compose.yml",
-    "env",
+    ".env",
 
     # src files
     "src/__init__.py",
